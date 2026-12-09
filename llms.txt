@@ -23,6 +23,6 @@
 
 ## Muut sivut ja oppaat
 - [Työnäytteet ja konseptiesimerkit](https://pieniwebstudio.com/portfolio.html)
-- [Oppaat yrittäjille](https://pieniwebstudio.com/blog/)
+- [Oppaat yrittäjille](https://pieniwebstudio.com/oppaat.html)
 - [Yhteystiedot ja tarjouspyyntö](https://pieniwebstudio.com/yhteystiedot.html)
 - [Tietosuojaseloste](https://pieniwebstudio.com/tietosuoja.html)
