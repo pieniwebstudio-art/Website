@@ -1,0 +1,28 @@
+# Pieni Web Studio
+
+> Pieni Web Studio on Kouvolassa toimiva verkkosivu- ja digipalvelustudio, joka suunnittelee ja toteuttaa moderneja, nopeita ja hakukoneoptimoidut verkkosivustoja, verkkokauppoja sekä ajanvarausjärjestelmiä yrityksille Kouvolassa, Kymenlaaksossa ja koko Suomessa.
+
+## Yritystiedot
+- Nimi: Pieni Web Studio (Web Studio)
+- Y-tunnus: 3334949-5
+- Osoite: Keskikatu 13, 45100 Kouvola, Suomi
+- Puhelin & WhatsApp: +358 46 803 7818
+- Sähköposti: pieniwebstudio@gmail.com
+- Verkkosivusto: https://pieniwebstudio.com/
+- Toiminta-alue: Kouvola, Kymenlaakso ja koko Suomi
+- Palvelukielet: Suomi (fi-FI), englanti
+
+## Pääpalvelut
+- [Kotisivut yrityksille](https://pieniwebstudio.com/kotisivut-yrityksille.html): Mobiiliystävälliset ja hakukoneoptimoidut kotisivut pienyrityksille ja yrittäjille.
+- [Verkkokaupat](https://pieniwebstudio.com/verkkokaupat.html): Verkkokaupan suunnittelu ja perustaminen sujuvalla ostopolulla.
+- [Ajanvarausjärjestelmät](https://pieniwebstudio.com/ajanvarausjarjestelmat.html): Sähköinen ajanvaraus kampaamoille, hoitoloille, hierojille, klinikoille ja korjaamoille.
+- [Hakukoneoptimointi (SEO)](https://pieniwebstudio.com/hakukoneoptimointi.html): Tekninen SEO, Core Web Vitals ja paikallinen näkyvyys Kouvolassa ja Kymenlaaksossa.
+- [Verkkosivujen uudistus](https://pieniwebstudio.com/verkkosivujen-uudistus.html): Vanhentuneen sivuston modernisointi hakukonenäkyvyys säilyttäen.
+- [Verkkosivujen ylläpito](https://pieniwebstudio.com/verkkosivujen-yllapito.html): Joustavat päivitykset ja tekninen ylläpito tarpeen mukaan tai sopimuksella.
+- [Räätälöity verkkokehitys](https://pieniwebstudio.com/verkkokehitys.html): Kevyet HTML/CSS/JavaScript-ratkaisut, hinta-arviolaskurit ja lomakeautomaatiot.
+
+## Muut sivut ja oppaat
+- [Työnäytteet ja konseptiesimerkit](https://pieniwebstudio.com/portfolio.html)
+- [Oppaat yrittäjille](https://pieniwebstudio.com/blog/)
+- [Yhteystiedot ja tarjouspyyntö](https://pieniwebstudio.com/yhteystiedot.html)
+- [Tietosuojaseloste](https://pieniwebstudio.com/tietosuoja.html)

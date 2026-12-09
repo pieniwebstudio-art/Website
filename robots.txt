@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Allow AI search crawlers for search visibility (GEO / AEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://pieniwebstudio.com/sitemap.xml
